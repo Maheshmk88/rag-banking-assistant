@@ -1,6 +1,6 @@
-# AI-Powered Banking Knowledge Assistant (RAG + FAISS)
+# RAG-Based Banking Document Assistant using LLMs
 
-This project is an intelligent document assistant that enables users to query banking documents using natural language. It is built using a Retrieval-Augmented Generation (RAG) pipeline with FAISS-based vector search and large language models.
+This project implements an AI-powered Retrieval-Augmented Generation (RAG) system for intelligent question-answering over banking documents such as KYC and AML policies. It leverages Large Language Models (LLMs), vector embeddings, and semantic search to retrieve relevant context and generate accurate, source-grounded responses.
 
 ---
 
@@ -26,9 +26,10 @@ All responses are grounded in the source documents, with references provided for
 ## Architecture
 
 User Query
-→ FAISS Retriever
-→ Relevant Document Chunks
-→ Prompt Template
+→ Query Embedding
+→ FAISS Vector Search
+→ Relevant Document Retrieval
+→ Context Injection (Prompt Engineering)
 → LLM (OpenAI)
 → Answer with Source Reference
 
@@ -38,11 +39,13 @@ User Query
 
 * Python
 * LangChain (LCEL)
-* OpenAI API
-* FAISS (Vector Similarity Search)
+* OpenAI API(LLMs)
+* FAISS (Vector Database)
+* Embeddings
+* Semantic Search
 * Streamlit
 * PyPDF
-
+* Prompt Engineering
 ---
 
 ## Project Structure
